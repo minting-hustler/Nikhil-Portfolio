@@ -6,7 +6,7 @@ window.PORTFOLIO = {
     name: 'Nikhil Kumar',
     role: 'AI & Backend Engineer',
     email: 'nikhil385713@gmail.com',
-    links: { github: '#', linkedin: '#', resume: '#' }, // TODO: real URLs
+    links: { github: 'https://github.com/minting-hustler', linkedin: 'https://www.linkedin.com/in/nikhil1203/', resume: 'https://drive.google.com/file/d/1FixVOzCSzDSdv610ATFTdL2QrYYXp3DO/view?usp=drive_link' },
   },
 
   about: {
@@ -247,7 +247,7 @@ window.PORTFOLIO = {
         ['Route', 'Confident decisions go through; low-confidence or suspicious ones go to a human.'],
       ],
       outcome: 'A working end-to-end platform with audit logs for every decision.',
-      links: { live: '#', source: '#' }, // TODO: real URLs
+      links: { live: 'https://plum-opd.vercel.app/login', source: 'https://github.com/minting-hustler/plum-opd' }, // TODO: live URL
     },
     {
       id: 'rl-control', code: 'D2', cat: 'RESEARCH', color: '#4aa8ff',
@@ -292,6 +292,7 @@ window.PORTFOLIO = {
         ['Show', 'React renders timing, filters and chat side by side.'],
       ],
       outcome: 'One page for the whole club on race day.',
+      links: { source: 'https://github.com/minting-hustler/Formula-1_Website' },
     },
   ],
 };
