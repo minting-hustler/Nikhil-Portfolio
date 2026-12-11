@@ -247,7 +247,7 @@ window.PORTFOLIO = {
         ['Route', 'Confident decisions go through; low-confidence or suspicious ones go to a human.'],
       ],
       outcome: 'A working end-to-end platform with audit logs for every decision.',
-      links: { live: 'https://plum-opd.vercel.app/login', source: 'https://github.com/minting-hustler/plum-opd' }, // TODO: live URL
+      links: { live: 'https://plum-opd.vercel.app', source: 'https://github.com/minting-hustler/plum-opd' }, // TODO: live URL
     },
     {
       id: 'rl-control', code: 'D2', cat: 'RESEARCH', color: '#4aa8ff',
